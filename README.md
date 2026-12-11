@@ -1,4 +1,4 @@
-![banner](https://github.com/user-attachments/assets/53febff2-d9ba-4ca4-9cc1-1f4c97fb441c)
+  <!--![banner](https://github.com/user-attachments/assets/53febff2-d9ba-4ca4-9cc1-1f4c97fb441c)-->
 <svg width="900" height="280" viewBox="0 0 900 280" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <!-- Deep dark background gradient -->
@@ -35,13 +35,13 @@
 ```ts
 const maruf = {
   name        : "Abdhullah Al Maruf",
-  role        : "MERN Stack Developer",
+  role        : "Full Stack Enginner",
   location    : "Bangladesh 🇧🇩",
   focus       : ["Scalable Web Apps", "Clean Architecture",  "Building Real Projects", "Improving UX"],
-  currently   : ["React", "React Router", "Next.js"],
+  currently   : ["dev ops", "Full stack projects", "Next.js"],
   collaborate : "Open Source & Beginner-Friendly Projects 🤝,
   funFact     :  "I enjoy solving problems and turning ideas into real applications 🚀",
-  ask_me_about: ["React", "Node.js", "MongoDB", "Express", "REST APIs"],
+  ask_me_about: ["docker", "Node.js", "Postgres", "Express", "Ai Enginnering"],
   available   : true,
 };
 ```
